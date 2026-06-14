@@ -1,1 +1,1 @@
-# PythonSnakEGameNotebook
+# PythonSnakeGameNotebook
